@@ -1,6 +1,6 @@
 # career-launch-project
 CMPE 131 Term Project - FALL 26
-CareerLaunch - Career Preparation & Progress tracker for CS/SW/DS students.
+CareerLaunch - Career Preparation & Progress tracker for CS/SWE/DS students.
 
 ## Run it
 1. Change directory to the */cmpe131-starter-ready* folder by entering in the terminal:  
